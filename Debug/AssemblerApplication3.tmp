@@ -1,0 +1,63 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega32A"</DEVICE>
+ <WORKING_DIR>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>D:/Program Files\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>D:\Program Files\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>D:/Program Files\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m32Adef.inc</FILE>
+  <FILE>D:/Program Files\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m32adef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\Debug\AssemblerApplication3.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>AssemblerApplication3.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>AssemblerApplication3.map</FILE>
+  <FILE>AssemblerApplication3.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <Init><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>178</LINE></Init>
+  <P_INT0><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>140</LINE></P_INT0>
+  <P_INT1><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>153</LINE></P_INT1>
+  <Timer_owf><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>204</LINE></Timer_owf>
+  <Timer_cmp><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>311</LINE></Timer_cmp>
+  <mas_a><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>19</LINE></mas_a>
+  <mas_b><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>20</LINE></mas_b>
+  <mas_c><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>22</LINE></mas_c>
+  <RUN_LABA2><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>27</LINE></RUN_LABA2>
+  <fill_a><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>33</LINE></fill_a>
+  <fill_b><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>44</LINE></fill_b>
+  <taking_b><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>60</LINE></taking_b>
+  <search_in_a><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>65</LINE></search_in_a>
+  <add_in_c><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>72</LINE></add_in_c>
+  <next_b><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>75</LINE></next_b>
+  <start_c><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>88</LINE></start_c>
+  <comparing><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>95</LINE></comparing>
+  <no_swap><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>107</LINE></no_swap>
+  <swaping><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>101</LINE></swaping>
+  <ShowMode><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>146</LINE></ShowMode>
+  <ch_mode_0><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>167</LINE></ch_mode_0>
+  <SPIM><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>201</LINE></SPIM>
+  <owf_case0><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>210</LINE></owf_case0>
+  <owf_case1><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>234</LINE></owf_case1>
+  <owf_case2><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>261</LINE></owf_case2>
+  <no_inc><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>223</LINE></no_inc>
+  <skip_clr_Stage><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>231</LINE></skip_clr_Stage>
+  <oc1_skip1><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>249</LINE></oc1_skip1>
+  <oc1_skip2><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>254</LINE></oc1_skip2>
+  <higher_64><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>274</LINE></higher_64>
+  <oc2_End><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>307</LINE></oc2_End>
+  <higher_128><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>286</LINE></higher_128>
+  <higher_192><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>298</LINE></higher_192>
+  <cmp_case0><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>317</LINE></cmp_case0>
+  <cmp_case1><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>319</LINE></cmp_case1>
+  <cmp_case2><FILE>c:\users\sunrise\Documents\Atmel Studio\7.0\AssemblerApplication3\AssemblerApplication3\main.asm</FILE><LINE>323</LINE></cmp_case2>
+ </LABELS>
+</ASSEMBLER_INFO>
